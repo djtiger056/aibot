@@ -1,4 +1,4 @@
-# LiveTa - AI 伴侣聊天系统
+# Ta - AI 伴侣聊天系统
 
 > 一个具备情绪引擎、三层记忆架构、多模态交互能力的 AI 陪伴型聊天机器人。
 
@@ -8,21 +8,14 @@
 ---
 
 ## 产品演示
-部分配置界面展示：
 
-### 1.基础配置
- <img width="1271" height="617" alt="屏幕截图 2026-07-03 122234" src="https://github.com/user-attachments/assets/48841ce1-e140-4ae2-814f-a35eea765a4c" />
-    高度自定义化，配置出独一无二的ta
-    
-### 2.记忆系统配置
-<img width="1257" height="616" alt="屏幕截图 2026-07-03 122307" src="https://github.com/user-attachments/assets/dc15f0e3-b030-422b-8740-d628e1b12245" />
-    可修改记忆配置，支持增删改查记忆系统
-    
-### 3.情绪系统
-     
-<img width="1262" height="620" alt="屏幕截图 2026-07-03 122323" src="https://github.com/user-attachments/assets/c3f6831a-19eb-45b3-b1cc-061258576ba0" />
-    ai伴侣有其自己的情绪系统，增强聊天情感
+### 1. 登录界面
+![登录界面](/screenshots/ta_01_login.png)
+支持用户登录、管理员登录、账号注册，采用深色渐变主题。
 
+### 2. 人格设定
+![人格设定](/screenshots/ta_02_personality.png)
+独立管理多个 AI 人格模板，支持添加、编辑、切换。
 
 ---
 
